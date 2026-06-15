@@ -1,0 +1,382 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "723ac6f8-f058-48e5-b4e0-d483daec7f9c")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 264.16 103.505)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0f1d9095-29f1-473e-b508-ae2671ba7844")
+		(property "Sheetname" "Distribution_Outputs"
+			(at 264.16 102.7934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "distribution.kicad_sch"
+			(at 264.16 107.8996 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chronos"
+				(path "/723ac6f8-f058-48e5-b4e0-d483daec7f9c"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 259.08 125.73)
+		(size 12.7 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "18186d84-c936-4f3b-8543-20dd2bcba841")
+		(property "Sheetname" "GPS_Receiver"
+			(at 259.08 125.0184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "gps_receiver.kicad_sch"
+			(at 259.08 133.9346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chronos"
+				(path "/723ac6f8-f058-48e5-b4e0-d483daec7f9c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 261.62 88.9)
+		(size 12.7 6.35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2ba079bc-f3ae-4477-9741-153e40db91ee")
+		(property "Sheetname" "CM4_Host"
+			(at 261.62 88.1884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "cm4.kicad_sch"
+			(at 261.62 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chronos"
+				(path "/723ac6f8-f058-48e5-b4e0-d483daec7f9c"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 266.7 73.66)
+		(size 12.7 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "63ad5e76-61a5-42f6-8cd7-ced43097b9e8")
+		(property "Sheetname" "Power_Distribution"
+			(at 266.7 72.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 266.7 79.3246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chronos"
+				(path "/723ac6f8-f058-48e5-b4e0-d483daec7f9c"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 259.08 139.7)
+		(size 12.7 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6e07fe92-d3f8-4dcf-90cd-3be037daac02")
+		(property "Sheetname" "Reference_Clock"
+			(at 259.08 138.9884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "reference_clock.kicad_sch"
+			(at 259.08 147.9046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chronos"
+				(path "/723ac6f8-f058-48e5-b4e0-d483daec7f9c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 272.415 46.99)
+		(size 12.7 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "95f68eb3-8cff-404d-83e9-6c5bb7d55c9f")
+		(property "Sheetname" "POE_Power"
+			(at 272.415 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "poe.kicad_sch"
+			(at 272.415 55.1946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chronos"
+				(path "/723ac6f8-f058-48e5-b4e0-d483daec7f9c"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 260.35 113.03)
+		(size 12.7 5.715)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b595e79d-8e16-4d98-ac9b-cb5c256211f0")
+		(property "Sheetname" "Front_Panel_Display"
+			(at 260.35 112.3184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "front_panel.kicad_sch"
+			(at 260.35 119.3296 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chronos"
+				(path "/723ac6f8-f058-48e5-b4e0-d483daec7f9c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 260.35 153.67)
+		(size 12.7 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c2da6269-6546-43ce-865f-439f255e44bd")
+		(property "Sheetname" "MCU_Core"
+			(at 260.35 152.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu_core.kicad_sch"
+			(at 260.35 163.1446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chronos"
+				(path "/723ac6f8-f058-48e5-b4e0-d483daec7f9c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

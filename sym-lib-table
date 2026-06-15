@@ -1,0 +1,9 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "LMK1C1104PWR") (type "KiCad") (uri "${KIPRJMOD}/LMK1C1104PWR/KiCADv6/2026-06-02_16-17-52.kicad_sym") (options "") (descr ""))
+	(lib (name "DAC8563SDGSR") (type "KiCad") (uri "${KIPRJMOD}/ul_DAC8563SDGSR/KiCADv6/2026-06-02_14-12-19.kicad_sym") (options "") (descr ""))
+	(lib (name "OPA4820IPWR") (type "KiCad") (uri "${KIPRJMOD}/ul_OPA4820IPWR/KiCADv6/2026-06-02_17-05-06.kicad_sym") (options "") (descr ""))
+	(lib (name "TPS2378DDA") (type "KiCad") (uri "${KIPRJMOD}/ul_TPS2378DDA/KiCADv6/2026-06-02_21-42-05.kicad_sym") (options "") (descr ""))
+	(lib (name "LM5020MM") (type "KiCad") (uri "${KIPRJMOD}/ul_LM5020MM-1/KiCADv6/2026-06-02_22-13-11.kicad_sym") (options "") (descr ""))
+	(lib (name "LM61430AASQRJRRQ1") (type "KiCad") (uri "${KIPRJMOD}/ul_LM61430AASQRJRRQ1/KiCADv6/2026-06-03_00-17-07.kicad_sym") (options "") (descr ""))
+)
